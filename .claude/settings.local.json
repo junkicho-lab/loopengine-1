@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(textutil -convert txt -stdout \"루프엔지니어링.rtf\")"
+    ]
+  }
+}
