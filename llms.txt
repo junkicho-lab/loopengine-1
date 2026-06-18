@@ -1,0 +1,30 @@
+# 루프 엔지니어링 이식 키트 (Loop Engineering Starter Kit)
+
+> 명령(프롬프트)이 아니라 *시스템*(루프)을 짜는 법을 실습하며 추출한 재사용 자산. 핵심 부품 — 스킬(규칙서)·기억장치(상태)·분리된 검증(critic)·가드레일(폭주 차단). 어떤 프로젝트든 ~10분에 이식한다.
+
+이식만 하려면 `README.md`의 Step 0~5를 따르라. Rails면 `_rails-starter/`, 아니면 `_template/`를 복사한다.
+아래는 저장소 전체의 한 줄 지도다.
+
+## 시작점 (먼저 읽어라)
+- [README.md](README.md): 두 이식 키트(범용·Rails)를 까는 Step 0~5 가이드 — 여기서 시작.
+- [llms.txt](llms.txt): (이 파일) 저장소 전체 한 줄 doc map.
+
+## 이식 키트 (이식 대상)
+- [_template/README.md](_template/README.md): 범용 키트 사용법 — 복사·채우기 3단계.
+- [_template/CLAUDE.md](_template/CLAUDE.md): 언어 무관 규칙서 빈칸판 — 작업규칙·가드레일·감독관 체크리스트 포함, `<...>` 채우기.
+- [_template/PROGRESS.md](_template/PROGRESS.md): 기억장치 빈칸판 — 종료조건·산출물체인·로그 형식.
+- [_template/.claude/agents/critic.md](_template/.claude/agents/critic.md): 범용 검사 전용 에이전트 — 읽기전용+검증명령 실행, FAIL/PASS 판정.
+- [_rails-starter/CLAUDE.md](_rails-starter/CLAUDE.md): Rails 8 채움본 규칙서 — bin/rails test·rubocop·brakeman·Contract-First TDD·Hotwire 규칙.
+- [_rails-starter/PROGRESS.md](_rails-starter/PROGRESS.md): Rails용 기억장치 — TDD(red→green) 로그 예시 포함.
+- [_rails-starter/.claude/agents/critic.md](_rails-starter/.claude/agents/critic.md): Rails용 critic — 테스트/린트/보안스캔을 실제 실행해 증거로 판정, 가짜 green 적발.
+
+## 개념·학습 기록 (이식 대상 아님 — 배경 자료)
+- [루프엔지니어링.rtf](루프엔지니어링.rtf): 개념 원본(영상 대본) — 5부품 + 기억장치 + 감독관 태도(검증은 사람 몫·인지적 항복 거부).
+- [SKILL.md](SKILL.md): 학습본 규칙서 — 가드레일 4종까지 critic 검증 통과한 완성형(이식은 _template/_rails-starter로).
+- [PROGRESS.md](PROGRESS.md): 학습 여정 기억장치 — critic 검증 8회·되돌아감·종료사유 기록.
+- [docs/component-automation.md](docs/component-automation.md): 오토메이션 부품 심화(크론≠오토메이션 함정 포함).
+- [docs/component-mcp.md](docs/component-mcp.md): 커넥트(MCP) 부품 심화.
+- [docs/external-scan.md](docs/external-scan.md): WebSearch로 끌어온 외부 자료 — 가드레일 4종의 출처.
+
+## 참고 (외부 도구 예시)
+- [INSTALL_FOR_AGENTS.md](INSTALL_FOR_AGENTS.md): GBrain 설치 가이드 — 기억장치·스킬·자율 정비 루프를 구현한 실제 도구. 이 키트와 무관하나 "루프를 제품화한" 레퍼런스.
